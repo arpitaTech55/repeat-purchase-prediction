@@ -1,0 +1,4 @@
+,accuracy,precision,recall,roc_auc
+Baseline rule,0.706,0.68,0.587,0.762
+Logistic regression,0.714,0.77,0.472,0.793
+Random forest,0.711,0.795,0.436,0.791
