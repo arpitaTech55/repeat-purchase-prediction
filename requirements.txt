@@ -1,6 +1,7 @@
 pandas
 numpy
 openpyxl
+pyarrow
 scikit-learn
 lightgbm
 shap
