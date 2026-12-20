@@ -1,10 +1,6 @@
 pandas
 numpy
-openpyxl
-pyarrow
-scikit-learn
-lightgbm
-shap
 matplotlib
-seaborn
+scikit-learn
+openpyxl
 jupyter
